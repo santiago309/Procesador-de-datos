@@ -1,0 +1,14 @@
+academicos.xls
+alumnos.xls
+Resultado.xlsx
+//academicos datos de comentarios, comentario, nombre, apellido, correo
+25
+26
+27
+28
+//alumnos datos de comentarios, comentario, nombre, apellido, correo
+25
+26
+27
+28
+

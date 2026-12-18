@@ -1,0 +1,4 @@
+C 3 =PROMEDIO(F{row},G{row},H{row},I{row},J{row},K{row},L{row},M{row},N{row})
+D 3 =PROMEDIO(U{row},V{row},W{row},X{row})
+E 3 =PROMEDIO(R{row},S{row},T{row})
+B 3 =PROMEDIO(C{row},O{row},P{row},Q{row},Y{row})
